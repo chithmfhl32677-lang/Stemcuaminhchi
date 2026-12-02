@@ -1,0 +1,6 @@
+{
+  "name": "Thăng Long Ký — Khám phá Du lịch & Ẩm thực Hà Nội",
+  "description": "Trang web tương tác khám phá di sản văn hóa, địa danh lịch sử với góc nhìn 3D và tinh hoa ẩm thực Hà Nội dành cho học sinh và du khách.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
